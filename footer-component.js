@@ -7,6 +7,11 @@ class FooterComponent extends HTMLElement {
   <section>
  
 <div class="share-container">
+        <ul class="share-buttons">    
+           <a href="mailto:mail@large-print-apps.com?subject=Website%20enquiry">
+             Contact Us
+           </a>
+     </ul>
   <h1>Share This Page:</h1>
   <ul class="share-buttons">
     <!-- Facebook -->
@@ -69,7 +74,7 @@ class FooterComponent extends HTMLElement {
 </div>
 </section>
 <section> <h1>
-  Privacy Policy: No data is collected.
+  Privacy Policy: The only data that you save to your device is your choice of colors, no other data is collected.
   </h1></section>
 
 </footer>
